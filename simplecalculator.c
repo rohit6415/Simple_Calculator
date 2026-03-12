@@ -24,7 +24,8 @@ int main()
     }
     else if(check==4)
     {
-        printf("The result after dividing %d and %d is %d.",a,b,a/b);
+        printf("The result after dividing %d and %d is %.2f.",a,b,(float)a/b);
     }
     
+
 }
